@@ -10,6 +10,15 @@ kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | gre
 ```
 
 **3. Fine Token**
-```
 keyword: deployment-controller-token
+Keep TokenID 
+
+**4. Start server
+```
+kubectl proxy
+```
+
+**4. Use this URL for open dashboard
+```
+http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/.
 ```
