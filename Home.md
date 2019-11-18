@@ -9,7 +9,8 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.0.0-b
 kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep admin-user | awk '{print }')
 ```
 
-**3. Fine Token**\n
+**3. Fine Token**
+
 keyword: deployment-controller-token
 Keep TokenID 
 
